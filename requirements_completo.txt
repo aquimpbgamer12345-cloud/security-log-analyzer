@@ -1,0 +1,6 @@
+numpy
+pyodbc
+geopy
+jupyterlab
+pandas
+plotly
